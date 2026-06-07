@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm turbo build",
+  "ignoreCommand": "pnpm dlx turbo-ignore",
+  "cleanUrls": false,
+  "trailingSlash": false
+}
